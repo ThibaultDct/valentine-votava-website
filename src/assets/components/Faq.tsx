@@ -101,8 +101,7 @@ export function Faq() {
 
       <AccordionItem title="Où est-ce que je me gare ?">
         <p>
-          Le cabinet dispose d'un parking. Vous pouvez vous garer sur les places
-          «&nbsp;Cab'Atypique&nbsp;».
+          Des places sont disponibles aux alentours du cabinet.
         </p>
       </AccordionItem>
 

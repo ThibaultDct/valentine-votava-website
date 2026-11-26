@@ -20,6 +20,10 @@ import cabinet2 from './assets/images/cabinet/cabinet2.jpeg';
 import cabinet4 from './assets/images/cabinet/cabinet4.jpeg';
 import cabinet5 from './assets/images/cabinet/cabinet5.jpeg';
 import doctolib from './assets/images/banniere_linkedin_psychologue.jpg';
+import cabinet6 from './assets/images/cabinet/cabinet6.jpg';
+import cabinet7 from './assets/images/cabinet/cabinet7.jpg';
+import cabinet8 from './assets/images/cabinet/cabinet8.jpg';
+import cabinet9 from './assets/images/cabinet/cabinet9.jpg';
 import { ContactForm } from './assets/components/ContactForm';
 import { Navigation } from './assets/components/Navigation';
 import { Hero } from './assets/components/Hero';
@@ -90,7 +94,7 @@ const PRACTICAL = [
 
 function App() {
   const [activeSection, setActiveSection] = useState('accueil');
-  const cabinetImages = [doctolib];
+  const cabinetImages = [doctolib, cabinet6, cabinet7, cabinet8, cabinet9];
 
   useEffect(() => {
     const sections = document.querySelectorAll<HTMLElement>('section[id]');
